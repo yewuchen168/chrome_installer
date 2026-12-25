@@ -70,20 +70,20 @@
 **下载链接**：[https://dl.google.com/release2/chrome/nhb7lx63bgce44rxermo4nogeu_162.0.8222.0/162.0.8222.0_chrome_installer_uncompressed.exe](https://dl.google.com/release2/chrome/nhb7lx63bgce44rxermo4nogeu_162.0.8222.0/162.0.8222.0_chrome_installer_uncompressed.exe)  
 
 ## win canary x86
-**最新版本**：162.0.8235.0  
-**文件大小**：426.89 MB  
-**校验值（Sha256）**：96d1b5d2d27c29fcc83b37b5cf8eedca8e66102a303613dc8eb303e665a0a38a  
-**下载链接**：[https://dl.google.com/release2/chrome/addzynfae4t7gnmkuhhotqmltgiq_162.0.8235.0/162.0.8235.0_chrome_installer_uncompressed.exe](https://dl.google.com/release2/chrome/addzynfae4t7gnmkuhhotqmltgiq_162.0.8235.0/162.0.8235.0_chrome_installer_uncompressed.exe)  
+**最新版本**：162.0.8237.0  
+**文件大小**：427.32 MB  
+**校验值（Sha256）**：cca10330664f29e5ef9bc825b33d6dc017ad8ee8a6294866f4247a74bd0e96fe  
+**下载链接**：[https://dl.google.com/release2/chrome/emdptcjihcnc5io6wzr7v6fhxm_162.0.8237.0/162.0.8237.0_chrome_installer_uncompressed.exe](https://dl.google.com/release2/chrome/emdptcjihcnc5io6wzr7v6fhxm_162.0.8237.0/162.0.8237.0_chrome_installer_uncompressed.exe)  
 
 ## win canary x64
-**最新版本**：162.0.8235.0  
-**文件大小**：747.95 MB  
-**校验值（Sha256）**：115e0ac2e13ee9a490306ba43610009d2a712c0f9a2512a436d16ba01202e45f  
-**下载链接**：[https://dl.google.com/release2/chrome/gxnsrz3gjlgu5owqqve66atwxq_162.0.8235.0/162.0.8235.0_chrome_installer_uncompressed.exe](https://dl.google.com/release2/chrome/gxnsrz3gjlgu5owqqve66atwxq_162.0.8235.0/162.0.8235.0_chrome_installer_uncompressed.exe)  
+**最新版本**：162.0.8237.0  
+**文件大小**：748.75 MB  
+**校验值（Sha256）**：4273bf4f2868802e94e23ebd6836c3e83493c953f1ed82d87f45f22190912572  
+**下载链接**：[https://dl.google.com/release2/chrome/amrrzuf6kuggfigatlzpigi4ku_162.0.8237.0/162.0.8237.0_chrome_installer_uncompressed.exe](https://dl.google.com/release2/chrome/amrrzuf6kuggfigatlzpigi4ku_162.0.8237.0/162.0.8237.0_chrome_installer_uncompressed.exe)  
 
 ## win canary arm64
-**最新版本**：162.0.8235.0  
-**文件大小**：696.13 MB  
-**校验值（Sha256）**：444cd30b8ef5184e105549e706f1b056a80995980be1f55a86389e67deb7a5d9  
-**下载链接**：[https://dl.google.com/release2/chrome/adg6pv5qjuakvif4rirqofosujda_162.0.8235.0/162.0.8235.0_chrome_installer_uncompressed.exe](https://dl.google.com/release2/chrome/adg6pv5qjuakvif4rirqofosujda_162.0.8235.0/162.0.8235.0_chrome_installer_uncompressed.exe)  
+**最新版本**：162.0.8237.0  
+**文件大小**：695.36 MB  
+**校验值（Sha256）**：8303c9b2fda05348575835eb1d396bd1b1956cce59f91982f821983247715f92  
+**下载链接**：[https://dl.google.com/release2/chrome/ioozso4kegls3q7nq4gp3hvpme_162.0.8237.0/162.0.8237.0_chrome_installer_uncompressed.exe](https://dl.google.com/release2/chrome/ioozso4kegls3q7nq4gp3hvpme_162.0.8237.0/162.0.8237.0_chrome_installer_uncompressed.exe)  
 
